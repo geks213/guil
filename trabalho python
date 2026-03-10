@@ -1,0 +1,26 @@
+"""idade = int(input("qual sua idade: "))
+if idade >= 16 :
+  print("voce ja pode voltar")
+else:
+  print("voce ja pode votar")"""
+
+"""numero = int(input("digite o pimeiro numero: "))
+numero2 = int(input("digite o segundo numero: "))
+if numero > numero2:
+    print(numero)
+else:
+    print(numero2)"""
+    
+"""valor = int (input("valor da compra: "))
+vip = input("cliente vip sim ou nao: ")
+if valor >200.00 and vip == "sim":
+    print(valor-valor*0.2)
+else:
+    print(valor-valor*0.05)"""
+    
+ano = int(input("ano bixesto: "))  
+if ano %4 == 0 or ano %100 != 0:
+    print("e um ano bixesto")
+else:
+    print("nao e um ano bixesto")
+    
